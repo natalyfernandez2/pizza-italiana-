@@ -17,57 +17,67 @@
 
 <body>
 
-    <!-- HEADER -->
-    <header class="header">
-        <div class="logo-titulo">
-            <img src="imagenes/OIP.webp" alt="Logo de pizza italiana">
-            <h1>Pizza Italiana</h1>
-        </div>
+ 
+<!-- HEADER -->
+<header class="header">
 
+    <div class="logo-titulo">
+        <img src="imagenes/OIP.webp" alt="Logo de pizza italiana">
+        <h1>Pizza Italiana</h1>
+    </div>
 
+    <nav class="menu">
+        <a href="#inicio">Inicio</a>
+        <a href="#historia">Historia</a>
+        <a href="#ingredientes">Ingredientes</a>
+        <a href="#preparacion">Preparación</a>
+        <a href="contactos.html" target="_blank">Contacto</a>
+    </nav>
 
+    <div class="redes-header">
+        <a href="#"><img src="imagenes/instagram.png" alt="Instagram"></a>
+        <a href="#"><img src="imagenes/whatsapp-social-media-logo-icon-free-png.webp" alt="WhatsApp"></a>
+        <a href="#"><img src="imagenes/facebook.jfif" alt="Facebook"></a>
+        <a href="#"><img src="imagenes/youtube.jfif" alt="YouTube"></a>
+    </div>
 
-        <nav class="menu">
-            <a href="#inicio">Inicio</a>
-            <a href="#historia">Historia</a>
-            <a href="#ingredientes">Ingredientes</a>
-            <a href="#preparacion">Preparación</a>
-           <a href="contactos.html" target="_blank">Contacto</a>
-        </nav>
+    <div class="header-botones">
+        <button onclick="bienvenida()" type="button" class="boton-bienvenida">
+            ¡Bienvenido!
+        </button>
 
-<button onclick="bienvenida()" type="button" name="button"></button>
+        <button id="botonInclusivo" onclick="cambiarModo()" type="button">
+            Activar modo inclusivo
+        </button>
+    </div>
 
-        <div class="redes-header">
-            <a href="#"><img src="imagenes/instagram.png" alt="Instagram"></a>
-            <a href="#"><img src="imagenes/whatsapp-social-media-logo-icon-free-png.webp" alt="WhatsApp"></a>
-            <a href="#"><img src="imagenes/facebook.jfif" alt="Facebook"></a>
-            <a href="#"><img src="imagenes/youtube.jfif" alt="YouTube"></a>
-        </div>
-<button id="botonInclusivo" onclick="cambiarModo()">
-    Activar modo inclusivo
-</button>
+</header>
 
-    </header>
 
 
     <main>
 
-        <!-- PORTADA -->
-        <section class="portada" id="inicio">
-            <div class="portada-texto">
-                <p class="subtitulo">TRADICIÓN Y SABOR ITALIANO</p>
-                <h2 class="satisfy-regular">El auténtico sabor de Italia</h2>
-                <p>
-                    Una receta tradicional, sencilla y deliciosa,
-                    para compartir en casa.
-                </p>
-                <a href="#ingredientes" class="boton">Descubrí la receta</a>
-            </div>
+<!-- PORTADA -->
+<section class="portada" id="inicio">
 
-            <div class="portada-imagen">
-                <img src="./imagenes/pizza.jpg" alt="Pizza italiana casera">
-            </div>
-        </section>
+    <div class="portada-texto">
+        <p class="subtitulo">TRADICIÓN Y SABOR ITALIANO</p>
+
+        <h2 class="satisfy-regular">El auténtico sabor de Italia</h2>
+
+        <p>
+            Una receta tradicional, sencilla y deliciosa,
+            para compartir en casa.
+        </p>
+
+        <a href="#ingredientes" class="boton">Descubrí la receta</a>
+    </div>
+
+    <div class="portada-imagen">
+        <img src="./imagenes/pizza.jpg" alt="Pizza italiana casera">
+    </div>
+
+</section>
 
 
         <!-- INTRODUCCIÓN E INGREDIENTES -->
@@ -368,34 +378,52 @@
 
     </main>
 
+<!-- FOOTER -->
+<footer id="contacto">
 
-    <!-- FOOTER -->
-    <footer id="contacto">
+    <div class="footer-logo">
+        <h2>Pizza Italiana</h2>
+        <span class="footer-decoracion">✦ ───────── ✦</span>
+        <p>Tradición y sabor en cada porción.</p>
+    </div>
 
-        <div class="footer-logo">
-            <h2>Pizza Italiana</h2>
-            <p>Tradición y sabor en cada porción.</p>
-        </div>
+    <div class="footer-redes">
+        <h3>Seguinos en nuestras redes</h3>
 
-        <div class="footer-redes">
-            <h3>Seguinos en nuestras redes</h3>
-
-            <div>
+        <div>
+            <a href="https://www.instagram.com/" target="_blank" aria-label="Instagram">
                 <img src="imagenes/instagram.png" alt="Instagram">
-                <img src="imagenes/whatsapp-social-media-logo-icon-free-png.webp" alt="WhatsApp">
-                <img src="imagenes/facebook.jfif" alt="Facebook">
-                <img src="imagenes/youtube.jfif" alt="YouTube">
-            </div>
-        </div>
+            </a>
 
-        <div class="footer-info">
-            <p>Desarrollado por Nataly Fernandez</p>
-            <a href="https://www.potrerodigital.org/" target="_blank">
-                Potrero Digital 2026
+            <a href="https://web.whatsapp.com/" target="_blank" aria-label="WhatsApp">
+                <img src="imagenes/whatsapp-social-media-logo-icon-free-png.webp" alt="WhatsApp">
+            </a>
+
+            <a href="https://www.facebook.com/" target="_blank" aria-label="Facebook">
+                <img src="imagenes/facebook.jfif" alt="Facebook">
+            </a>
+
+            <a href="https://www.youtube.com/" target="_blank" aria-label="YouTube">
+                <img src="imagenes/youtube.jfif" alt="YouTube">
             </a>
         </div>
+    </div>
 
-    </footer>
+    <div class="footer-info">
+        <p>Desarrollado por</p>
+        <h3>Nataly Fernandez</h3>
+        <a href="https://www.potrerodigital.org/" target="_blank">
+            Potrero Digital 2026
+        </a>
+    </div>
+
+    <div class="footer-final">
+        <p>BUON APPETITO!</p>
+    </div>
+
+</footer>
+
 
 </body>
 </html>
+
