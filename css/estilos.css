@@ -131,11 +131,10 @@ a {
     letter-spacing: 3px;
 }
 
-.portada-texto h2 {
-    color: #fffaf2;
-    font-size: 48px;
-    line-height: 1.15;
-    margin-bottom: 20px;
+.portada-texto h2 .satisfy-regular {
+  font-family:"Satisfy",cursive;
+  font-weight: 400;
+  font-style: normal;
 }
 
 .portada-texto p {
@@ -449,7 +448,6 @@ a {
 /* =========================
    OTRAS RECETAS
 ========================= */
-
 .recetas-similares {
     padding: 50px 5%;
     background-color: #eee0ca;
@@ -461,11 +459,33 @@ a {
     margin-bottom: 30px;
 }
 
+
 .recetas-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 20px;
+    width: 100%;
+    box-sizing: border-box;
 }
+
+.recetas-grid .card {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+.recetas-grid .card-img-top {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.recetas-grid .card-body {
+    overflow-wrap: break-word;
+}
+
 
 .receta {
     background-color: #fffaf2;
@@ -505,6 +525,63 @@ a {
     background-color: #7e1d1d;
 }
 
+
+
+/* CORRECCIÓN DEL DISEÑO DE LAS TARJETAS */
+
+.recetas-similares .recetas-grid > .card {
+    background-color: #fffaf2 !important;
+    border: 2px solid #e2c9a8 !important;
+    border-radius: 15px !important;
+    overflow: hidden;
+    padding: 0 !important;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.recetas-similares .recetas-grid > .card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.recetas-similares .card .card-img-top {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.recetas-similares .card .card-body {
+    background-color: #fffaf2 !important;
+    padding: 20px;
+}
+
+.recetas-similares .card .card-title {
+    color: #a52a2a !important;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.recetas-similares .card .card-text {
+    color: #444 !important;
+    font-size: 14px;
+}
+
+.recetas-similares .card .card-body a {
+    display: inline-block;
+    background-color: #a52a2a !important;
+    color: white !important;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+    text-decoration: none !important;
+    transition: 0.3s;
+}
+
+.recetas-similares .card .card-body a:hover {
+    background-color: #7e1d1d !important;
+}
 
 /* =========================
    FOOTER
@@ -708,4 +785,64 @@ footer {
     height: 50px;
     object-fit: cover;
     margin: 0;
+}
+
+
+.satisfy-regular {
+  font-family: "Satisfy", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* MODO INCLUSIVO */
+body.modo-inclusivo {
+    background-color: #121212 !important;
+    color: white !important;
+}
+
+/* Títulos y textos */
+body.modo-inclusivo h1,
+body.modo-inclusivo h2,
+body.modo-inclusivo h3,
+body.modo-inclusivo p,
+body.modo-inclusivo li,
+body.modo-inclusivo span,
+body.modo-inclusivo label {
+    color: white !important;
+}
+
+/* Contenedores */
+body.modo-inclusivo section,
+body.modo-inclusivo article,
+body.modo-inclusivo .card,
+body.modo-inclusivo .container,
+body.modo-inclusivo .row {
+    background-color: #121212 !important;
+    color: white !important;
+}
+
+/* Enlaces */
+body.modo-inclusivo a {
+    color: #ffff00 !important;
+}
+/* BOTÓN MODO INCLUSIVO */
+#botonInclusivo {
+    background-color: #742f3b;
+    color: #fff8ed;
+    border: 2px solid #742f3b;
+    border-radius: 30px;
+    padding: 12px 24px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Efecto al pasar el mouse */
+#botonInclusivo:hover {
+    background-color: #fff8ed;
+    color: #742f3b;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.25);
 }

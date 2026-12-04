@@ -5,7 +5,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pizza Italiana Tradicional</title>
-    <link rel="stylesheet" href="./css/estilos.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Satisfy&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="./css/estilos.css">
+<script src="./js/scrip.js"></script>
+
 </head>
 
 <body>
@@ -17,6 +24,9 @@
             <h1>Pizza Italiana</h1>
         </div>
 
+
+
+
         <nav class="menu">
             <a href="#inicio">Inicio</a>
             <a href="#historia">Historia</a>
@@ -25,12 +35,18 @@
            <a href="contactos.html" target="_blank">Contacto</a>
         </nav>
 
+<button onclick="bienvenida()" type="button" name="button"></button>
+
         <div class="redes-header">
             <a href="#"><img src="imagenes/instagram.png" alt="Instagram"></a>
             <a href="#"><img src="imagenes/whatsapp-social-media-logo-icon-free-png.webp" alt="WhatsApp"></a>
             <a href="#"><img src="imagenes/facebook.jfif" alt="Facebook"></a>
             <a href="#"><img src="imagenes/youtube.jfif" alt="YouTube"></a>
         </div>
+<button id="botonInclusivo" onclick="cambiarModo()">
+    Activar modo inclusivo
+</button>
+
     </header>
 
 
@@ -40,7 +56,7 @@
         <section class="portada" id="inicio">
             <div class="portada-texto">
                 <p class="subtitulo">TRADICIÓN Y SABOR ITALIANO</p>
-                <h2>El auténtico sabor de Italia</h2>
+                <h2 class="satisfy-regular">El auténtico sabor de Italia</h2>
                 <p>
                     Una receta tradicional, sencilla y deliciosa,
                     para compartir en casa.
@@ -271,47 +287,84 @@
         </section>
 
 
-        <!-- OTRAS PIZZAS -->
-        <section class="recetas-similares">
+<section class="recetas-similares">
 
-            <h2>Otras pizzas del mundo</h2>
+    <h2>Otras pizzas del mundo</h2>
 
-            <div class="recetas-grid">
+    <div class="recetas-grid">
 
-                <article class="receta">
-                   <img src="imagenes/pizza estilo new york.webp" alt="">
-                    <h3>Pizza estilo Nueva York</h3>
-                    <a href="https://tn.com.ar/cocina/2024/03/02/como-hacer-pizza-estilo-new-york-facil-y-rapido-receta-paso-a-paso/" target="_blank">
-                        Conocer receta
-                    </a>
-                </article>
+        <!-- Pizza estilo Nueva York -->
+        <section class="card">
+            <img src="imagenes/pizza estilo new york.webp" class="card-img-top" alt="Pizza estilo Nueva York">
 
-                <article class="receta">
-                <img src="imagenes/pizza estilo chicago.webp" alt="">
-                    <h3>Pizza estilo Chicago</h3>
-                    <a href="https://www.abc.es/recetasderechupete/pizza-chicago/21520/" target="_blank">
-                        Conocer receta
-                    </a>
-                </article>
+            <div class="card-body">
+                <h4 class="card-title">Pizza estilo Nueva York</h4>
 
-                <article class="receta">
-                   <img src="imagenes/pizza estilo noruego.webp" alt="">
-                    <h3>Pizza estilo noruego</h3>
-                    <a href="https://mx.flavelo.com/recetas/pizza-a-la-noruega" target="_blank">
-                        Conocer receta
-                    </a>
-                </article>
+                <p class="card-text">
+                    Conocé esta pizza de masa fina y flexible, característica de Nueva York.
+                </p>
 
-                <article class="receta">
-                    <img src="imagenes/pizza estilo argentino.jfif" alt="">
-                    <h3>Pizza estilo argentino </h3>
-                    <a href="https://chifadukang.com/es/blog/pizza-argentina-como-hacerla-en-casa/" target="_blank">
-                        Conocer receta
-                    </a>
-                </article>
-
+                <a href="https://tn.com.ar/cocina/2024/03/02/como-hacer-pizza-estilo-new-york-facil-y-rapido-receta-paso-a-paso/" target="_blank">
+                    Conocer receta
+                </a>
             </div>
         </section>
+
+
+        <!-- Pizza estilo Noruego -->
+        <section class="card">
+            <img src="imagenes/pizza estilo noruego.webp" class="card-img-top" alt="Pizza estilo Noruego">
+
+            <div class="card-body">
+                <h4 class="card-title">Pizza estilo noruego</h4>
+
+                <p class="card-text">
+                    Descubrí una variedad de pizza inspirada en la gastronomía noruega.
+                </p>
+
+                <a href="https://mx.flavelo.com/recetas/pizza-a-la-noruega" target="_blank">
+                    Conocer receta
+                </a>
+            </div>
+        </section>
+
+
+        <!-- Pizza estilo Argentino -->
+        <section class="card">
+            <img src="imagenes/pizza estilo argentino.jfif" class="card-img-top" alt="Pizza estilo Argentino">
+
+            <div class="card-body">
+                <h4 class="card-title">Pizza estilo argentino</h4>
+
+                <p class="card-text">
+                    Conocé la tradicional pizza argentina, famosa por su abundante queso y masa esponjosa.
+                </p>
+
+                <a href="https://chifadukang.com/es/blog/pizza-argentina-como-hacerla-en-casa/" target="_blank">
+                    Conocer receta
+                </a>
+            </div>
+        </section>
+
+
+        <!-- Pizza estilo Chicago -->
+        <section class="card">
+            <img src="imagenes/pizza estilo chicago.webp" class="card-img-top" alt="Pizza estilo Chicago">
+
+            <div class="card-body">
+                <h4 class="card-title">Pizza estilo Chicago</h4>
+
+                <p class="card-text">
+                    Descubrí la famosa pizza estilo Chicago, reconocida por su masa alta y su gran cantidad de relleno.
+                </p>
+
+                <a href="https://www.abc.es/recetasderechupete/pizza-chicago/21520/" target="_blank">
+                    Conocer receta
+                </a>
+            </div>
+        </section>
+
+  
 
     </main>
 
